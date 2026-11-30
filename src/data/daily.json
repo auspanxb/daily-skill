@@ -1,47 +1,47 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "weather": {
     "city": "Shanghai",
-    "temp": "14",
-    "condition": "Sunny",
-    "humidity": "30",
-    "wind": "9"
+    "temp": "20",
+    "condition": "Smoky haze",
+    "humidity": "40",
+    "wind": "10"
   },
   "news": [
     {
-      "title": "Attention Kmart shoppers – music played over the store PA",
-      "url": "https://www.attentionshoppers.net/",
-      "score": 117,
-      "by": "ChrisArchitect",
-      "time": 1795919063
+      "title": "Sudoku's Hidden Rule",
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "score": 75,
+      "by": "multifasciatus",
+      "time": 1796010588
     },
     {
-      "title": "PocketBase has moved off GitHub",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "score": 259,
-      "by": "p2detar",
-      "time": 1795903935
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "score": 250,
+      "by": "nhatcher",
+      "time": 1795995577
     },
     {
-      "title": "Optimizing Rustc's next trait solver",
-      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-      "score": 43,
-      "by": "g0xA52A2A",
-      "time": 1795613038
+      "title": "Post-quantum encryption adoption",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "score": 180,
+      "by": "mfiguiere",
+      "time": 1795995108
     },
     {
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "url": "https://tinysfo.com/",
-      "score": 372,
-      "by": "eiiot",
-      "time": 1795897177
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "score": 358,
+      "by": "madflojo",
+      "time": 1795971774
     },
     {
-      "title": "The importance of understanding what the fuck is going on",
-      "url": "https://blog.jsbarretto.com/post/understanding",
-      "score": 238,
-      "by": "notfried",
-      "time": 1795902096
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "url": "https://health.clevelandclinic.org/ozempic-babies",
+      "score": 88,
+      "by": "illidan1000",
+      "time": 1795995762
     }
   ],
   "skills": [
@@ -54,13 +54,13 @@
     {
       "name": "linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "stars": 6277,
+      "stars": 6293,
       "url": "https://github.com/sergebulaev/linkedin-skills"
     },
     {
       "name": "nihaixia",
       "description": "倪海厦视角的中医Agent Skill，基于倪海厦教学资料开发，蒸馏倪师伤寒论、金匮要略、黄帝内经、神农本草经、针灸篇等，人纪/医案/经方思维，六经辨证，八纲辨证，天机道，天纪，紫微斗数，易经，阴阳，八卦，五行，风水，地纪等，总结8个诊断公式+快速诊断流程图+脉舌速查+七步走思维模式，蒸馏129条伤寒论 · 23篇金匮 · 72篇黄帝内经 · 神农本草经374种本草（上137/中110/下127） · 1257 例结构化案例 + 243 例叙事医案 · 2,452页讲义。",
-      "stars": 4338,
+      "stars": 4348,
       "url": "https://github.com/jangviktor-web/nihaixia"
     }
   ]
