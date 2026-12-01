@@ -1,66 +1,66 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "weather": {
     "city": "Shanghai",
-    "temp": "20",
+    "temp": "16",
     "condition": "Smoky haze",
-    "humidity": "40",
-    "wind": "10"
+    "humidity": "83",
+    "wind": "11"
   },
   "news": [
     {
-      "title": "Sudoku's Hidden Rule",
-      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-      "score": 75,
-      "by": "multifasciatus",
-      "time": 1796010588
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "score": 124,
+      "by": "gpi",
+      "time": 1796127180
     },
     {
-      "title": "Claude and I found a dwarf planet candidate",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "score": 250,
-      "by": "nhatcher",
-      "time": 1795995577
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "url": "https://draftmux.raine.dev/",
+      "score": 73,
+      "by": "rane",
+      "time": 1796124590
     },
     {
-      "title": "Post-quantum encryption adoption",
-      "url": "https://radar.cloudflare.com/post-quantum",
-      "score": 180,
-      "by": "mfiguiere",
-      "time": 1795995108
+      "title": "Bob's Company",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "score": 286,
+      "by": "BerislavLopac",
+      "time": 1796114794
     },
     {
-      "title": "If you want failover to work well, use it often",
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-      "score": 358,
-      "by": "madflojo",
-      "time": 1795971774
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/2026",
+      "score": 9,
+      "by": "meffmadd",
+      "time": 1796132877
     },
     {
-      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
-      "url": "https://health.clevelandclinic.org/ozempic-babies",
-      "score": 88,
-      "by": "illidan1000",
-      "time": 1795995762
+      "title": "Goals don't work. Rely on your values",
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "score": 78,
+      "by": "adamci",
+      "time": 1796122809
     }
   ],
   "skills": [
     {
       "name": "skills",
       "description": "Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session operation, isolated multi-account browsing.",
-      "stars": 6447,
+      "stars": 6449,
       "url": "https://github.com/browser-act/skills"
     },
     {
       "name": "linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "stars": 6293,
+      "stars": 6325,
       "url": "https://github.com/sergebulaev/linkedin-skills"
     },
     {
       "name": "nihaixia",
       "description": "倪海厦视角的中医Agent Skill，基于倪海厦教学资料开发，蒸馏倪师伤寒论、金匮要略、黄帝内经、神农本草经、针灸篇等，人纪/医案/经方思维，六经辨证，八纲辨证，天机道，天纪，紫微斗数，易经，阴阳，八卦，五行，风水，地纪等，总结8个诊断公式+快速诊断流程图+脉舌速查+七步走思维模式，蒸馏129条伤寒论 · 23篇金匮 · 72篇黄帝内经 · 神农本草经374种本草（上137/中110/下127） · 1257 例结构化案例 + 243 例叙事医案 · 2,452页讲义。",
-      "stars": 4348,
+      "stars": 4390,
       "url": "https://github.com/jangviktor-web/nihaixia"
     }
   ]
