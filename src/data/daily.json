@@ -1,66 +1,60 @@
 {
-  "date": "2026-12-01",
-  "weather": {
-    "city": "Shanghai",
-    "temp": "16",
-    "condition": "Smoky haze",
-    "humidity": "83",
-    "wind": "11"
-  },
+  "date": "2026-12-02",
+  "weather": null,
   "news": [
     {
-      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-      "score": 124,
-      "by": "gpi",
-      "time": 1796127180
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "score": 962,
+      "by": "intunderflow",
+      "time": 1796226747
     },
     {
-      "title": "Show HN: A GUI for polishing the text your coding agent writes",
-      "url": "https://draftmux.raine.dev/",
-      "score": 73,
-      "by": "rane",
-      "time": 1796124590
+      "title": "The end of freelance web development",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "score": 133,
+      "by": "vishnugupta",
+      "time": 1796234441
     },
     {
-      "title": "Bob's Company",
-      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
-      "score": 286,
-      "by": "BerislavLopac",
-      "time": 1796114794
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "url": "https://8e9f.github.io/amber_eye/",
+      "score": 58,
+      "by": "gcmeplz",
+      "time": 1796236715
     },
     {
-      "title": "Advent of Code 2026",
-      "url": "https://adventofcode.com/2026",
-      "score": 9,
-      "by": "meffmadd",
-      "time": 1796132877
+      "title": "Subminute CI",
+      "url": "https://engineering.moab.com/posts/subminute-ci/",
+      "score": 83,
+      "by": "tamentis",
+      "time": 1796234046
     },
     {
-      "title": "Goals don't work. Rely on your values",
-      "url": "https://adam.ci/train/goals-do-not-work/",
-      "score": 78,
-      "by": "adamci",
-      "time": 1796122809
+      "title": "Zig gets improved float parser/formatter",
+      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "score": 54,
+      "by": "Retro_Dev",
+      "time": 1796236941
     }
   ],
   "skills": [
     {
       "name": "skills",
       "description": "Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session operation, isolated multi-account browsing.",
-      "stars": 6449,
+      "stars": 6453,
       "url": "https://github.com/browser-act/skills"
     },
     {
       "name": "linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "stars": 6325,
+      "stars": 6363,
       "url": "https://github.com/sergebulaev/linkedin-skills"
     },
     {
       "name": "nihaixia",
       "description": "倪海厦视角的中医Agent Skill，基于倪海厦教学资料开发，蒸馏倪师伤寒论、金匮要略、黄帝内经、神农本草经、针灸篇等，人纪/医案/经方思维，六经辨证，八纲辨证，天机道，天纪，紫微斗数，易经，阴阳，八卦，五行，风水，地纪等，总结8个诊断公式+快速诊断流程图+脉舌速查+七步走思维模式，蒸馏129条伤寒论 · 23篇金匮 · 72篇黄帝内经 · 神农本草经374种本草（上137/中110/下127） · 1257 例结构化案例 + 243 例叙事医案 · 2,452页讲义。",
-      "stars": 4390,
+      "stars": 4396,
       "url": "https://github.com/jangviktor-web/nihaixia"
     }
   ]
