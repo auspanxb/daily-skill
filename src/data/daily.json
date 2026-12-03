@@ -1,60 +1,66 @@
 {
-  "date": "2026-12-02",
-  "weather": null,
+  "date": "2026-12-03",
+  "weather": {
+    "city": "Shanghai",
+    "temp": "14",
+    "condition": "Smoky haze",
+    "humidity": "89",
+    "wind": "9"
+  },
   "news": [
     {
-      "title": "NSA advises immediate transition to post-quantum cryptography",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "score": 962,
-      "by": "intunderflow",
-      "time": 1796226747
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "score": 710,
+      "by": "magru",
+      "time": 1796319171
     },
     {
-      "title": "The end of freelance web development",
-      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-      "score": 133,
-      "by": "vishnugupta",
-      "time": 1796234441
+      "title": "NixOS 26.11",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "score": 293,
+      "by": "lostmsu",
+      "time": 1796325874
     },
     {
-      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-      "url": "https://8e9f.github.io/amber_eye/",
-      "score": 58,
-      "by": "gcmeplz",
-      "time": 1796236715
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "score": 112,
+      "by": "bobbitybobob",
+      "time": 1796329854
     },
     {
-      "title": "Subminute CI",
-      "url": "https://engineering.moab.com/posts/subminute-ci/",
-      "score": 83,
-      "by": "tamentis",
-      "time": 1796234046
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "score": 91,
+      "by": "latexr",
+      "time": 1796334078
     },
     {
-      "title": "Zig gets improved float parser/formatter",
-      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
-      "score": 54,
-      "by": "Retro_Dev",
-      "time": 1796236941
+      "title": "How Far Behind Are Open-Weight Models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "score": 454,
+      "by": "ModelForge",
+      "time": 1796314977
     }
   ],
   "skills": [
     {
       "name": "skills",
       "description": "Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session operation, isolated multi-account browsing.",
-      "stars": 6453,
+      "stars": 6459,
       "url": "https://github.com/browser-act/skills"
     },
     {
       "name": "linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "stars": 6363,
+      "stars": 6386,
       "url": "https://github.com/sergebulaev/linkedin-skills"
     },
     {
       "name": "nihaixia",
       "description": "倪海厦视角的中医Agent Skill，基于倪海厦教学资料开发，蒸馏倪师伤寒论、金匮要略、黄帝内经、神农本草经、针灸篇等，人纪/医案/经方思维，六经辨证，八纲辨证，天机道，天纪，紫微斗数，易经，阴阳，八卦，五行，风水，地纪等，总结8个诊断公式+快速诊断流程图+脉舌速查+七步走思维模式，蒸馏129条伤寒论 · 23篇金匮 · 72篇黄帝内经 · 神农本草经374种本草（上137/中110/下127） · 1257 例结构化案例 + 243 例叙事医案 · 2,452页讲义。",
-      "stars": 4396,
+      "stars": 4408,
       "url": "https://github.com/jangviktor-web/nihaixia"
     }
   ]
