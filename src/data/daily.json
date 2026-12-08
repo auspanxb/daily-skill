@@ -1,60 +1,66 @@
 {
-  "date": "2026-12-07",
-  "weather": null,
+  "date": "2026-12-08",
+  "weather": {
+    "city": "Shanghai",
+    "temp": "11",
+    "condition": "Overcast ",
+    "humidity": "71",
+    "wind": "17"
+  },
   "news": [
     {
-      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-      "url": "https://chetaslua.github.io/pelican-ride/",
-      "score": 231,
-      "by": "FiderHi",
-      "time": 1796614888
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "score": 1014,
+      "by": "susam",
+      "time": 1796669169
     },
     {
-      "title": "Anonymous Lean proof of resolution of singularities",
-      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-      "score": 249,
-      "by": "fireflysentinel",
-      "time": 1796608738
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "score": 615,
+      "by": "acossta",
+      "time": 1796677586
     },
     {
-      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-      "score": 90,
-      "by": "eatitraw",
-      "time": 1796613571
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "score": 252,
+      "by": "wglb",
+      "time": 1796694188
     },
     {
-      "title": "Making open-source models reliable research assistants for mathematicians",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "score": 838,
-      "by": "iamjs",
-      "time": 1796573081
+      "title": "Ask HN: Is learning a waste of time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "score": 687,
+      "by": "dylanhouli",
+      "time": 1796665056
     },
     {
-      "title": "FreeCAD 26.3 released, moving to three releases a year",
-      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
-      "score": 53,
-      "by": "AlenaSato",
-      "time": 1796614312
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "url": "https://mrbruh.com/zoom/",
+      "score": 201,
+      "by": "mtlynch",
+      "time": 1796693575
     }
   ],
   "skills": [
     {
-      "name": "skills",
-      "description": "Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session operation, isolated multi-account browsing.",
-      "stars": 6470,
-      "url": "https://github.com/browser-act/skills"
-    },
-    {
       "name": "linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "stars": 6455,
+      "stars": 6473,
       "url": "https://github.com/sergebulaev/linkedin-skills"
+    },
+    {
+      "name": "skills",
+      "description": "Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session operation, isolated multi-account browsing.",
+      "stars": 6469,
+      "url": "https://github.com/browser-act/skills"
     },
     {
       "name": "nihaixia",
       "description": "倪海厦视角的中医Agent Skill，基于倪海厦教学资料开发，蒸馏倪师伤寒论、金匮要略、黄帝内经、神农本草经、针灸篇等，人纪/医案/经方思维，六经辨证，八纲辨证，天机道，天纪，紫微斗数，易经，阴阳，八卦，五行，风水，地纪等，总结8个诊断公式+快速诊断流程图+脉舌速查+七步走思维模式，蒸馏129条伤寒论 · 23篇金匮 · 72篇黄帝内经 · 神农本草经374种本草（上137/中110/下127） · 1257 例结构化案例 + 243 例叙事医案 · 2,452页讲义。",
-      "stars": 4430,
+      "stars": 4453,
       "url": "https://github.com/jangviktor-web/nihaixia"
     }
   ]
