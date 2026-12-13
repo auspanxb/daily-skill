@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "weather": {
     "city": "Shanghai",
     "temp": "12",
-    "condition": "Light drizzle",
-    "humidity": "78",
-    "wind": "11"
+    "condition": "Light rain",
+    "humidity": "92",
+    "wind": "20"
   },
   "news": [
     {
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "score": 271,
-      "by": "LatentFox",
-      "time": 1797055761
-    },
-    {
-      "title": "GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "score": 1537,
-      "by": "sfkgtbor",
-      "time": 1797015468
-    },
-    {
-      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-      "score": 49,
-      "by": "DeepLogin",
-      "time": 1797070456
-    },
-    {
-      "title": "Show HN: Building a Peer to Peer \"Internet\"",
-      "url": "https://github.com/plainprince/pwb",
-      "score": 35,
-      "by": "plainprince",
-      "time": 1797071710
-    },
-    {
-      "title": "Notes on the TRACE Act",
-      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "title": "Memory safe C and C++, checked at compile time",
+      "url": "https://safe-c-project.github.io/",
       "score": 181,
-      "by": "neil_macintyre",
-      "time": 1797052614
+      "by": "rurban",
+      "time": 1797139307
+    },
+    {
+      "title": "Ask HN: What are you optimistic about?",
+      "url": "https://news.ycombinator.com/item?id=50872798",
+      "score": 146,
+      "by": "joddystreet",
+      "time": 1797135407
+    },
+    {
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "score": 549,
+      "by": "momentmaker",
+      "time": 1797111888
+    },
+    {
+      "title": "Ace Music V1 Flash: Local open weight text to song",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "score": 26,
+      "by": "rawsyn",
+      "time": 1797154238
+    },
+    {
+      "title": "The extended Riemann hypothesis",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "score": 382,
+      "by": "pelican0",
+      "time": 1797115726
     }
   ],
   "skills": [
     {
       "name": "linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "stars": 6552,
+      "stars": 6563,
       "url": "https://github.com/sergebulaev/linkedin-skills"
     },
     {
@@ -60,7 +60,7 @@
     {
       "name": "nihaixia",
       "description": "倪海厦视角的中医Agent Skill，基于倪海厦教学资料开发，蒸馏倪师伤寒论、金匮要略、黄帝内经、神农本草经、针灸篇等，人纪/医案/经方思维，六经辨证，八纲辨证，天机道，天纪，紫微斗数，易经，阴阳，八卦，五行，风水，地纪等，总结8个诊断公式+快速诊断流程图+脉舌速查+七步走思维模式，蒸馏129条伤寒论 · 23篇金匮 · 72篇黄帝内经 · 神农本草经374种本草（上137/中110/下127） · 1257 例结构化案例 + 243 例叙事医案 · 2,452页讲义。",
-      "stars": 4514,
+      "stars": 4519,
       "url": "https://github.com/jangviktor-web/nihaixia"
     }
   ]
