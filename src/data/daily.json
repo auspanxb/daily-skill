@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "weather": {
     "city": "Shanghai",
-    "temp": "12",
-    "condition": "Light rain",
-    "humidity": "92",
-    "wind": "20"
+    "temp": "7",
+    "condition": "Patchy rain nearby",
+    "humidity": "68",
+    "wind": "17"
   },
   "news": [
     {
-      "title": "Memory safe C and C++, checked at compile time",
-      "url": "https://safe-c-project.github.io/",
-      "score": 181,
-      "by": "rurban",
-      "time": 1797139307
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "score": 25,
+      "by": "paulgdp",
+      "time": 1797244824
     },
     {
-      "title": "Ask HN: What are you optimistic about?",
-      "url": "https://news.ycombinator.com/item?id=50872798",
-      "score": 146,
-      "by": "joddystreet",
-      "time": 1797135407
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "score": 508,
+      "by": "lumpa",
+      "time": 1797204679
     },
     {
-      "title": "I found re-used images in Alzheimer's papers",
-      "url": "https://science.caseyhandmer.com/alzheimers/",
-      "score": 549,
-      "by": "momentmaker",
-      "time": 1797111888
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "score": 594,
+      "by": "ADevWithAnIdea",
+      "time": 1797190798
     },
     {
-      "title": "Ace Music V1 Flash: Local open weight text to song",
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "score": 26,
-      "by": "rawsyn",
-      "time": 1797154238
+      "title": "Advent of NT4",
+      "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+      "score": 12,
+      "by": "PortableCode",
+      "time": 1797247395
     },
     {
-      "title": "The extended Riemann hypothesis",
-      "url": "https://math.mit.edu/~drew/erh/",
-      "score": 382,
-      "by": "pelican0",
-      "time": 1797115726
+      "title": "Loading the Dice in SQLite",
+      "url": "https://philipotoole.com/loading-the-dice-in-sqlite/",
+      "score": 32,
+      "by": "otoolep",
+      "time": 1796999277
     }
   ],
   "skills": [
     {
       "name": "linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "stars": 6563,
+      "stars": 6592,
       "url": "https://github.com/sergebulaev/linkedin-skills"
     },
     {
       "name": "skills",
       "description": "Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session operation, isolated multi-account browsing.",
-      "stars": 6494,
+      "stars": 6515,
       "url": "https://github.com/browser-act/skills"
     },
     {
       "name": "nihaixia",
       "description": "倪海厦视角的中医Agent Skill，基于倪海厦教学资料开发，蒸馏倪师伤寒论、金匮要略、黄帝内经、神农本草经、针灸篇等，人纪/医案/经方思维，六经辨证，八纲辨证，天机道，天纪，紫微斗数，易经，阴阳，八卦，五行，风水，地纪等，总结8个诊断公式+快速诊断流程图+脉舌速查+七步走思维模式，蒸馏129条伤寒论 · 23篇金匮 · 72篇黄帝内经 · 神农本草经374种本草（上137/中110/下127） · 1257 例结构化案例 + 243 例叙事医案 · 2,452页讲义。",
-      "stars": 4519,
+      "stars": 4545,
       "url": "https://github.com/jangviktor-web/nihaixia"
     }
   ]
