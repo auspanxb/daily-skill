@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "weather": {
     "city": "Shanghai",
-    "temp": "7",
-    "condition": "Patchy rain nearby",
-    "humidity": "68",
-    "wind": "17"
+    "temp": "4",
+    "condition": "Overcast ",
+    "humidity": "81",
+    "wind": "11"
   },
   "news": [
     {
-      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-      "score": 25,
-      "by": "paulgdp",
-      "time": 1797244824
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "score": 647,
+      "by": "edent",
+      "time": 1797350612
     },
     {
-      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
-      "url": "https://vurt.org/articles/leaving-canonical/",
-      "score": 508,
-      "by": "lumpa",
-      "time": 1797204679
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "url": "https://github.com/rfgplk/fibmalloc",
+      "score": 30,
+      "by": "rfgplk",
+      "time": 1797355583
     },
     {
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "url": "https://gravitylinux.org/blog/m4-release/",
-      "score": 594,
-      "by": "ADevWithAnIdea",
-      "time": 1797190798
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "score": 207,
+      "by": "akapadia4",
+      "time": 1797348374
     },
     {
-      "title": "Advent of NT4",
-      "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
-      "score": 12,
-      "by": "PortableCode",
-      "time": 1797247395
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "url": "https://github.com/tenderlove/zruby",
+      "score": 58,
+      "by": "ksec",
+      "time": 1797348665
     },
     {
-      "title": "Loading the Dice in SQLite",
-      "url": "https://philipotoole.com/loading-the-dice-in-sqlite/",
-      "score": 32,
-      "by": "otoolep",
-      "time": 1796999277
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "score": 71,
+      "by": "technics256",
+      "time": 1797346427
     }
   ],
   "skills": [
     {
       "name": "linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "stars": 6592,
+      "stars": 6609,
       "url": "https://github.com/sergebulaev/linkedin-skills"
     },
     {
       "name": "skills",
       "description": "Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session operation, isolated multi-account browsing.",
-      "stars": 6515,
+      "stars": 6454,
       "url": "https://github.com/browser-act/skills"
     },
     {
       "name": "nihaixia",
       "description": "倪海厦视角的中医Agent Skill，基于倪海厦教学资料开发，蒸馏倪师伤寒论、金匮要略、黄帝内经、神农本草经、针灸篇等，人纪/医案/经方思维，六经辨证，八纲辨证，天机道，天纪，紫微斗数，易经，阴阳，八卦，五行，风水，地纪等，总结8个诊断公式+快速诊断流程图+脉舌速查+七步走思维模式，蒸馏129条伤寒论 · 23篇金匮 · 72篇黄帝内经 · 神农本草经374种本草（上137/中110/下127） · 1257 例结构化案例 + 243 例叙事医案 · 2,452页讲义。",
-      "stars": 4545,
+      "stars": 4559,
       "url": "https://github.com/jangviktor-web/nihaixia"
     }
   ]
