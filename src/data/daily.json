@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "weather": {
     "city": "Shanghai",
-    "temp": "4",
+    "temp": "6",
     "condition": "Smoky haze",
-    "humidity": "75",
-    "wind": "10"
+    "humidity": "55",
+    "wind": "7"
   },
   "news": [
     {
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "score": 711,
-      "by": "zdw",
-      "time": 1797380819
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "score": 732,
+      "by": "slopinthebag",
+      "time": 1797464686
     },
     {
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "score": 2222,
-      "by": "edent",
-      "time": 1797350612
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "score": 2611,
+      "by": "jarboot",
+      "time": 1797447520
     },
     {
-      "title": "Fiat EV for €9990",
-      "url": "https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore",
-      "score": 52,
-      "by": "tosh",
-      "time": 1797415040
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "score": 831,
+      "by": "todsacerdoti",
+      "time": 1797451105
     },
     {
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "score": 240,
-      "by": "notfried",
-      "time": 1797391599
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "score": 202,
+      "by": "MarcScott",
+      "time": 1797465872
     },
     {
-      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-      "url": "https://cloud-lab-lovis.vercel.app",
-      "score": 13,
-      "by": "Ericuka",
-      "time": 1797416061
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "score": 77,
+      "by": "wondersky",
+      "time": 1797469928
     }
   ],
   "skills": [
     {
       "name": "linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "stars": 6627,
+      "stars": 6647,
       "url": "https://github.com/sergebulaev/linkedin-skills"
     },
     {
       "name": "skills",
       "description": "Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session operation, isolated multi-account browsing.",
-      "stars": 6456,
+      "stars": 6457,
       "url": "https://github.com/browser-act/skills"
     },
     {
       "name": "nihaixia",
       "description": "倪海厦视角的中医Agent Skill，基于倪海厦教学资料开发，蒸馏倪师伤寒论、金匮要略、黄帝内经、神农本草经、针灸篇等，人纪/医案/经方思维，六经辨证，八纲辨证，天机道，天纪，紫微斗数，易经，阴阳，八卦，五行，风水，地纪等，总结8个诊断公式+快速诊断流程图+脉舌速查+七步走思维模式，蒸馏129条伤寒论 · 23篇金匮 · 72篇黄帝内经 · 神农本草经374种本草（上137/中110/下127） · 1257 例结构化案例 + 243 例叙事医案 · 2,452页讲义。",
-      "stars": 4565,
+      "stars": 4569,
       "url": "https://github.com/jangviktor-web/nihaixia"
     }
   ]
