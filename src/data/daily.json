@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "weather": {
     "city": "Shanghai",
     "temp": "7",
-    "condition": "Light rain",
-    "humidity": "90",
-    "wind": "11"
+    "condition": "Light drizzle",
+    "humidity": "86",
+    "wind": "18"
   },
   "news": [
     {
-      "title": "Mistral 5 Nano and Flash",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "score": 1072,
-      "by": "terramex",
-      "time": 1797532437
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "score": 325,
+      "by": "modulovalue",
+      "time": 1797635844
     },
     {
-      "title": "Bill C-22's passage is a generational mistake",
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "score": 1332,
-      "by": "laurex",
-      "time": 1797517492
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "url": "https://project-elyx.github.io/ATor/",
+      "score": 937,
+      "by": "rendx",
+      "time": 1797617161
     },
     {
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "score": 302,
-      "by": "mahmoudimus",
-      "time": 1797540295
+      "title": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "score": 371,
+      "by": "giancarlostoro",
+      "time": 1797629094
     },
     {
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "url": "https://support.google.com/mail/answer/17101213?hl=en",
-      "score": 98,
-      "by": "nreece",
-      "time": 1797489756
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "score": 68,
+      "by": "cwaffles",
+      "time": 1797643904
     },
     {
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "url": "https://opencode.ai/changelog/v2.6.0",
-      "score": 844,
-      "by": "wondersky",
-      "time": 1797519666
+      "title": "Muse Video 2",
+      "url": "https://dev.meta.ai/models/muse-video",
+      "score": 57,
+      "by": "handfuloflight",
+      "time": 1797643393
     }
   ],
   "skills": [
     {
       "name": "linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "stars": 6660,
+      "stars": 6675,
       "url": "https://github.com/sergebulaev/linkedin-skills"
     },
     {
       "name": "skills",
       "description": "Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session operation, isolated multi-account browsing.",
-      "stars": 6459,
+      "stars": 6461,
       "url": "https://github.com/browser-act/skills"
     },
     {
       "name": "nihaixia",
       "description": "倪海厦视角的中医Agent Skill，基于倪海厦教学资料开发，蒸馏倪师伤寒论、金匮要略、黄帝内经、神农本草经、针灸篇等，人纪/医案/经方思维，六经辨证，八纲辨证，天机道，天纪，紫微斗数，易经，阴阳，八卦，五行，风水，地纪等，总结8个诊断公式+快速诊断流程图+脉舌速查+七步走思维模式，蒸馏129条伤寒论 · 23篇金匮 · 72篇黄帝内经 · 神农本草经374种本草（上137/中110/下127） · 1257 例结构化案例 + 243 例叙事医案 · 2,452页讲义。",
-      "stars": 4577,
+      "stars": 4584,
       "url": "https://github.com/jangviktor-web/nihaixia"
     }
   ]
