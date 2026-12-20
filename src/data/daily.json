@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "weather": {
     "city": "Shanghai",
-    "temp": "7",
-    "condition": "Light drizzle",
-    "humidity": "86",
-    "wind": "18"
+    "temp": "5",
+    "condition": "Sunny",
+    "humidity": "65",
+    "wind": "16"
   },
   "news": [
     {
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "score": 325,
-      "by": "modulovalue",
-      "time": 1797635844
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "score": 503,
+      "by": "lukasschwab",
+      "time": 1797720427
     },
     {
-      "title": "Anna's Archive Torrent Swarm Triage",
-      "url": "https://project-elyx.github.io/ATor/",
-      "score": 937,
-      "by": "rendx",
-      "time": 1797617161
+      "title": "Claudnt: A chatbot that refuses every request",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "score": 106,
+      "by": "brian-bfz",
+      "time": 1797732993
     },
     {
-      "title": "Muse Glimmer 1.5",
-      "url": "https://dev.meta.ai/models/muse-glimmer",
-      "score": 371,
-      "by": "giancarlostoro",
-      "time": 1797629094
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "score": 1174,
+      "by": "f6v",
+      "time": 1797704970
     },
     {
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
-      "score": 68,
-      "by": "cwaffles",
-      "time": 1797643904
+      "title": "What code looks like when you're blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "score": 248,
+      "by": "mwcampbell",
+      "time": 1797689405
     },
     {
-      "title": "Muse Video 2",
-      "url": "https://dev.meta.ai/models/muse-video",
-      "score": 57,
-      "by": "handfuloflight",
-      "time": 1797643393
+      "title": "City Wikis could make the internet kinda fun again",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "score": 200,
+      "by": "cookmeplox",
+      "time": 1797619630
     }
   ],
   "skills": [
     {
       "name": "linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "stars": 6675,
+      "stars": 6689,
       "url": "https://github.com/sergebulaev/linkedin-skills"
     },
     {
       "name": "skills",
       "description": "Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session operation, isolated multi-account browsing.",
-      "stars": 6461,
+      "stars": 6463,
       "url": "https://github.com/browser-act/skills"
     },
     {
       "name": "nihaixia",
       "description": "倪海厦视角的中医Agent Skill，基于倪海厦教学资料开发，蒸馏倪师伤寒论、金匮要略、黄帝内经、神农本草经、针灸篇等，人纪/医案/经方思维，六经辨证，八纲辨证，天机道，天纪，紫微斗数，易经，阴阳，八卦，五行，风水，地纪等，总结8个诊断公式+快速诊断流程图+脉舌速查+七步走思维模式，蒸馏129条伤寒论 · 23篇金匮 · 72篇黄帝内经 · 神农本草经374种本草（上137/中110/下127） · 1257 例结构化案例 + 243 例叙事医案 · 2,452页讲义。",
-      "stars": 4584,
+      "stars": 4592,
       "url": "https://github.com/jangviktor-web/nihaixia"
     }
   ]
