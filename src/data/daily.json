@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "weather": {
     "city": "Shanghai",
-    "temp": "5",
-    "condition": "Sunny",
-    "humidity": "65",
-    "wind": "16"
+    "temp": "4",
+    "condition": "Smoky haze",
+    "humidity": "52",
+    "wind": "7"
   },
   "news": [
     {
-      "title": "Don't pay Claude API rates",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "score": 503,
-      "by": "lukasschwab",
-      "time": 1797720427
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "score": 429,
+      "by": "v_e_r_n_e",
+      "time": 1797810636
     },
     {
-      "title": "Claudnt: A chatbot that refuses every request",
-      "url": "https://www.daniellitt.com/research-preview/",
-      "score": 106,
-      "by": "brian-bfz",
-      "time": 1797732993
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "score": 223,
+      "by": "zanek",
+      "time": 1797813677
     },
     {
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "score": 1174,
-      "by": "f6v",
-      "time": 1797704970
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "score": 48,
+      "by": "nreece",
+      "time": 1797818311
     },
     {
-      "title": "What code looks like when you're blind",
-      "url": "https://quin.fyi/posts/what-code-looks-like.html",
-      "score": 248,
-      "by": "mwcampbell",
-      "time": 1797689405
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "score": 552,
+      "by": "sdko",
+      "time": 1797796325
     },
     {
-      "title": "City Wikis could make the internet kinda fun again",
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "score": 200,
-      "by": "cookmeplox",
-      "time": 1797619630
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "score": 88,
+      "by": "tomclancy",
+      "time": 1797812536
     }
   ],
   "skills": [
     {
       "name": "linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "stars": 6689,
+      "stars": 6702,
       "url": "https://github.com/sergebulaev/linkedin-skills"
     },
     {
       "name": "skills",
       "description": "Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session operation, isolated multi-account browsing.",
-      "stars": 6463,
+      "stars": 6468,
       "url": "https://github.com/browser-act/skills"
     },
     {
       "name": "nihaixia",
       "description": "倪海厦视角的中医Agent Skill，基于倪海厦教学资料开发，蒸馏倪师伤寒论、金匮要略、黄帝内经、神农本草经、针灸篇等，人纪/医案/经方思维，六经辨证，八纲辨证，天机道，天纪，紫微斗数，易经，阴阳，八卦，五行，风水，地纪等，总结8个诊断公式+快速诊断流程图+脉舌速查+七步走思维模式，蒸馏129条伤寒论 · 23篇金匮 · 72篇黄帝内经 · 神农本草经374种本草（上137/中110/下127） · 1257 例结构化案例 + 243 例叙事医案 · 2,452页讲义。",
-      "stars": 4592,
+      "stars": 4599,
       "url": "https://github.com/jangviktor-web/nihaixia"
     }
   ]
