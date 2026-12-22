@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "weather": {
     "city": "Shanghai",
-    "temp": "4",
+    "temp": "11",
     "condition": "Smoky haze",
-    "humidity": "52",
-    "wind": "7"
+    "humidity": "56",
+    "wind": "9"
   },
   "news": [
     {
-      "title": "Goodbye, Anthropic",
-      "url": "https://verne.sh/goodbye-anthropic/",
-      "score": 429,
-      "by": "v_e_r_n_e",
-      "time": 1797810636
+      "title": "\"I can't give you that tokenizer\"",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "score": 1365,
+      "by": "ubutler",
+      "time": 1797896060
     },
     {
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "score": 223,
-      "by": "zanek",
-      "time": 1797813677
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "score": 320,
+      "by": "tocariimaa",
+      "time": 1797905443
     },
     {
-      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "score": 48,
-      "by": "nreece",
-      "time": 1797818311
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "score": 279,
+      "by": "0xbadcafebee",
+      "time": 1797905896
     },
     {
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "score": 552,
-      "by": "sdko",
-      "time": 1797796325
+      "title": "Sitting Congress members have ties to Anthropic",
+      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "score": 143,
+      "by": "Lockal",
+      "time": 1797910421
     },
     {
-      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-      "score": 88,
-      "by": "tomclancy",
-      "time": 1797812536
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "score": 1083,
+      "by": "_hmj",
+      "time": 1797881762
     }
   ],
   "skills": [
     {
       "name": "linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "stars": 6702,
+      "stars": 6724,
       "url": "https://github.com/sergebulaev/linkedin-skills"
     },
     {
       "name": "skills",
       "description": "Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session operation, isolated multi-account browsing.",
-      "stars": 6468,
+      "stars": 6473,
       "url": "https://github.com/browser-act/skills"
     },
     {
       "name": "nihaixia",
       "description": "倪海厦视角的中医Agent Skill，基于倪海厦教学资料开发，蒸馏倪师伤寒论、金匮要略、黄帝内经、神农本草经、针灸篇等，人纪/医案/经方思维，六经辨证，八纲辨证，天机道，天纪，紫微斗数，易经，阴阳，八卦，五行，风水，地纪等，总结8个诊断公式+快速诊断流程图+脉舌速查+七步走思维模式，蒸馏129条伤寒论 · 23篇金匮 · 72篇黄帝内经 · 神农本草经374种本草（上137/中110/下127） · 1257 例结构化案例 + 243 例叙事医案 · 2,452页讲义。",
-      "stars": 4599,
+      "stars": 4606,
       "url": "https://github.com/jangviktor-web/nihaixia"
     }
   ]
