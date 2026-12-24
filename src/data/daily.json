@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "weather": {
     "city": "Shanghai",
-    "temp": "10",
+    "temp": "8",
     "condition": "Light drizzle",
-    "humidity": "90",
-    "wind": "8"
+    "humidity": "89",
+    "wind": "10"
   },
   "news": [
     {
-      "title": "Starship Caught",
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "score": 1223,
-      "by": "iamronaldo",
-      "time": 1797968786
+      "title": "A sonnet for another machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "score": 179,
+      "by": "frabjoused",
+      "time": 1798078428
     },
     {
-      "title": "Tell HN: Upvote interesting stories on /newest",
-      "url": "https://news.ycombinator.com/item?id=51008888",
-      "score": 612,
-      "by": "surprisetalk",
-      "time": 1797956161
+      "title": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "score": 519,
+      "by": "carnevalem",
+      "time": 1797898964
     },
     {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "score": 1382,
-      "by": "notfried",
-      "time": 1797955089
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "score": 984,
+      "by": "samwho",
+      "time": 1798046028
     },
     {
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "score": 402,
-      "by": "Seattle3503",
-      "time": 1797971611
+      "title": "The PalmPilot was a software wonderland–no app store required",
+      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "score": 50,
+      "by": "rbanffy",
+      "time": 1797961208
     },
     {
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "score": 267,
-      "by": "brushfoot",
-      "time": 1797985683
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "score": 320,
+      "by": "seizethecheese",
+      "time": 1798070012
     }
   ],
   "skills": [
     {
       "name": "linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "stars": 6740,
+      "stars": 6762,
       "url": "https://github.com/sergebulaev/linkedin-skills"
     },
     {
       "name": "skills",
       "description": "Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session operation, isolated multi-account browsing.",
-      "stars": 6476,
+      "stars": 6478,
       "url": "https://github.com/browser-act/skills"
     },
     {
       "name": "nihaixia",
       "description": "倪海厦视角的中医Agent Skill，基于倪海厦教学资料开发，蒸馏倪师伤寒论、金匮要略、黄帝内经、神农本草经、针灸篇等，人纪/医案/经方思维，六经辨证，八纲辨证，天机道，天纪，紫微斗数，易经，阴阳，八卦，五行，风水，地纪等，总结8个诊断公式+快速诊断流程图+脉舌速查+七步走思维模式，蒸馏129条伤寒论 · 23篇金匮 · 72篇黄帝内经 · 神农本草经374种本草（上137/中110/下127） · 1257 例结构化案例 + 243 例叙事医案 · 2,452页讲义。",
-      "stars": 4613,
+      "stars": 4614,
       "url": "https://github.com/jangviktor-web/nihaixia"
     }
   ]
