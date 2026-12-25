@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "weather": {
     "city": "Shanghai",
-    "temp": "8",
-    "condition": "Light drizzle",
-    "humidity": "89",
-    "wind": "10"
+    "temp": "7",
+    "condition": "Smoky haze",
+    "humidity": "58",
+    "wind": "19"
   },
   "news": [
     {
-      "title": "A sonnet for another machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-      "score": 179,
-      "by": "frabjoused",
-      "time": 1798078428
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "score": 1219,
+      "by": "jorispeeters",
+      "time": 1798053465
     },
     {
-      "title": "We are entering the software singularity",
-      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "score": 519,
-      "by": "carnevalem",
-      "time": 1797898964
+      "title": "What's New in Ruby 4.1",
+      "url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "score": 44,
+      "by": "nithinbekal",
+      "time": 1798167534
     },
     {
-      "title": "Shellvetica",
-      "url": "https://eieio.games/shellvetica/",
-      "score": 984,
-      "by": "samwho",
-      "time": 1798046028
+      "title": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "score": 829,
+      "by": "abalashov",
+      "time": 1797865191
     },
     {
-      "title": "The PalmPilot was a software wonderland–no app store required",
-      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
-      "score": 50,
-      "by": "rbanffy",
-      "time": 1797961208
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "score": 399,
+      "by": "amlweems",
+      "time": 1798141685
     },
     {
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "score": 320,
-      "by": "seizethecheese",
-      "time": 1798070012
+      "title": "Zerotier Data Security Incident",
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "score": 31,
+      "by": "deepspace",
+      "time": 1798166967
     }
   ],
   "skills": [
     {
       "name": "linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "stars": 6762,
+      "stars": 6804,
       "url": "https://github.com/sergebulaev/linkedin-skills"
     },
     {
       "name": "skills",
       "description": "Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session operation, isolated multi-account browsing.",
-      "stars": 6478,
+      "stars": 6479,
       "url": "https://github.com/browser-act/skills"
     },
     {
       "name": "nihaixia",
       "description": "倪海厦视角的中医Agent Skill，基于倪海厦教学资料开发，蒸馏倪师伤寒论、金匮要略、黄帝内经、神农本草经、针灸篇等，人纪/医案/经方思维，六经辨证，八纲辨证，天机道，天纪，紫微斗数，易经，阴阳，八卦，五行，风水，地纪等，总结8个诊断公式+快速诊断流程图+脉舌速查+七步走思维模式，蒸馏129条伤寒论 · 23篇金匮 · 72篇黄帝内经 · 神农本草经374种本草（上137/中110/下127） · 1257 例结构化案例 + 243 例叙事医案 · 2,452页讲义。",
-      "stars": 4614,
+      "stars": 4622,
       "url": "https://github.com/jangviktor-web/nihaixia"
     }
   ]
