@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "weather": {
     "city": "Shanghai",
     "temp": "10",
-    "condition": "Partly Cloudy ",
-    "humidity": "45",
+    "condition": "Smoky haze",
+    "humidity": "77",
     "wind": "7"
   },
   "news": [
     {
-      "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-      "url": "https://emeraldbook.org/news/dec-2526-2/",
-      "score": 133,
-      "by": "razorbeamz",
-      "time": 1798517601
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "score": 884,
+      "by": "MrFinch",
+      "time": 1798574490
     },
     {
-      "title": "Removing a fraud prevention test from Claude",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "score": 270,
-      "by": "matthieu_bl",
-      "time": 1798507133
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "score": 409,
+      "by": "ex-aws-dude",
+      "time": 1798577458
     },
     {
-      "title": "rm -rf /usr (2011)",
-      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
-      "score": 7,
-      "by": "frostbyte64",
-      "time": 1798522092
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "score": 1587,
+      "by": "acossta",
+      "time": 1798553795
     },
     {
-      "title": "Humane",
-      "url": "https://www.yanirnulman.com/humane",
-      "score": 126,
-      "by": "jxmorris12",
-      "time": 1798506830
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "score": 196,
+      "by": "notfried",
+      "time": 1798587218
     },
     {
-      "title": "NetBSD: The operating system that refuses to retire",
-      "url": "https://yespress.io/netbsd",
-      "score": 31,
-      "by": "jaypatelani",
-      "time": 1798358550
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "score": 227,
+      "by": "giuliomagnifico",
+      "time": 1798563992
     }
   ],
   "skills": [
     {
       "name": "linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "stars": 9097,
+      "stars": 9447,
       "url": "https://github.com/sergebulaev/linkedin-skills"
     },
     {
       "name": "skills",
       "description": "Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session operation, isolated multi-account browsing.",
-      "stars": 6508,
+      "stars": 6511,
       "url": "https://github.com/browser-act/skills"
     },
     {
       "name": "nihaixia",
       "description": "倪海厦视角的中医Agent Skill，基于倪海厦教学资料开发，蒸馏倪师伤寒论、金匮要略、黄帝内经、神农本草经、针灸篇等，人纪/医案/经方思维，六经辨证，八纲辨证，天机道，天纪，紫微斗数，易经，阴阳，八卦，五行，风水，地纪等，总结8个诊断公式+快速诊断流程图+脉舌速查+七步走思维模式，蒸馏129条伤寒论 · 23篇金匮 · 72篇黄帝内经 · 神农本草经374种本草（上137/中110/下127） · 1257 例结构化案例 + 243 例叙事医案 · 2,452页讲义。",
-      "stars": 4636,
+      "stars": 4645,
       "url": "https://github.com/jangviktor-web/nihaixia"
     }
   ]
