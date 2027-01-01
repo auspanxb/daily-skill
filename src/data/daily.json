@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "weather": {
     "city": "Shanghai",
-    "temp": "10",
-    "condition": "Smoky haze",
-    "humidity": "69",
-    "wind": "15"
+    "temp": "1",
+    "condition": "Partly Cloudy ",
+    "humidity": "47",
+    "wind": "17"
   },
   "news": [
     {
-      "title": "NIST – Cryptographic Algorithm Transitions",
-      "url": "https://csrc.nist.gov/projects/crypto-transitions",
-      "score": 432,
-      "by": "jacobedawson",
-      "time": 1798670852
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "score": 69,
+      "by": "rzk",
+      "time": 1798744742
     },
     {
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "score": 1016,
-      "by": "frabjoused",
-      "time": 1798649414
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "score": 700,
+      "by": "jasondavies",
+      "time": 1798742142
     },
     {
-      "title": "Computer, Please",
-      "url": "https://computerplease.dev/",
-      "score": 80,
-      "by": "handfuloflight",
-      "time": 1798679972
+      "title": "Squid reveal a different evolutionary route to complex nervous systems: study",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "score": 18,
+      "by": "momentmaker",
+      "time": 1798753037
     },
     {
-      "title": "How LLMs work, an intuitive and visual guide",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "score": 863,
-      "by": "jonathanhuang",
-      "time": 1798648709
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "score": 767,
+      "by": "saaaaaam",
+      "time": 1798734144
     },
     {
-      "title": "Vegetables are now half as nutritious than 60 years ago",
-      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
-      "score": 259,
-      "by": "Tomte",
-      "time": 1798648722
+      "title": "Bliss lies on the other side of boredom",
+      "url": "https://www.henrikkarlsson.xyz/p/boredom",
+      "score": 18,
+      "by": "saikatsg",
+      "time": 1798742168
     }
   ],
   "skills": [
     {
       "name": "linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "stars": 9645,
+      "stars": 9815,
       "url": "https://github.com/sergebulaev/linkedin-skills"
     },
     {
       "name": "skills",
       "description": "Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session operation, isolated multi-account browsing.",
-      "stars": 6511,
+      "stars": 6512,
       "url": "https://github.com/browser-act/skills"
     },
     {
       "name": "nihaixia",
       "description": "倪海厦视角的中医Agent Skill，基于倪海厦教学资料开发，蒸馏倪师伤寒论、金匮要略、黄帝内经、神农本草经、针灸篇等，人纪/医案/经方思维，六经辨证，八纲辨证，天机道，天纪，紫微斗数，易经，阴阳，八卦，五行，风水，地纪等，总结8个诊断公式+快速诊断流程图+脉舌速查+七步走思维模式，蒸馏129条伤寒论 · 23篇金匮 · 72篇黄帝内经 · 神农本草经374种本草（上137/中110/下127） · 1257 例结构化案例 + 243 例叙事医案 · 2,452页讲义。",
-      "stars": 4653,
+      "stars": 4656,
       "url": "https://github.com/jangviktor-web/nihaixia"
     }
   ]
