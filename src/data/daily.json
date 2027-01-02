@@ -1,66 +1,66 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "weather": {
     "city": "Shanghai",
-    "temp": "1",
-    "condition": "Partly Cloudy ",
-    "humidity": "47",
-    "wind": "17"
+    "temp": "4",
+    "condition": "Smoky haze",
+    "humidity": "32",
+    "wind": "12"
   },
   "news": [
     {
-      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "url": "https://thelastshelf.org/",
-      "score": 69,
-      "by": "rzk",
-      "time": 1798744742
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "score": 158,
+      "by": "loganfrederick",
+      "time": 1798857753
     },
     {
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "url": "https://river.ai/river-1-base",
-      "score": 700,
-      "by": "jasondavies",
-      "time": 1798742142
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "score": 395,
+      "by": "newswangerd",
+      "time": 1798812739
     },
     {
-      "title": "Squid reveal a different evolutionary route to complex nervous systems: study",
-      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
-      "score": 18,
-      "by": "momentmaker",
-      "time": 1798753037
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "score": 103,
+      "by": "simonw",
+      "time": 1798852487
     },
     {
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "score": 767,
-      "by": "saaaaaam",
-      "time": 1798734144
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "score": 735,
+      "by": "lasajar",
+      "time": 1798823218
     },
     {
-      "title": "Bliss lies on the other side of boredom",
-      "url": "https://www.henrikkarlsson.xyz/p/boredom",
-      "score": 18,
-      "by": "saikatsg",
-      "time": 1798742168
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "score": 195,
+      "by": "mattgodbolt",
+      "time": 1798810159
     }
   ],
   "skills": [
     {
       "name": "linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "stars": 9815,
+      "stars": 9985,
       "url": "https://github.com/sergebulaev/linkedin-skills"
     },
     {
       "name": "skills",
       "description": "Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session operation, isolated multi-account browsing.",
-      "stars": 6512,
+      "stars": 6513,
       "url": "https://github.com/browser-act/skills"
     },
     {
       "name": "nihaixia",
       "description": "倪海厦视角的中医Agent Skill，基于倪海厦教学资料开发，蒸馏倪师伤寒论、金匮要略、黄帝内经、神农本草经、针灸篇等，人纪/医案/经方思维，六经辨证，八纲辨证，天机道，天纪，紫微斗数，易经，阴阳，八卦，五行，风水，地纪等，总结8个诊断公式+快速诊断流程图+脉舌速查+七步走思维模式，蒸馏129条伤寒论 · 23篇金匮 · 72篇黄帝内经 · 神农本草经374种本草（上137/中110/下127） · 1257 例结构化案例 + 243 例叙事医案 · 2,452页讲义。",
-      "stars": 4656,
+      "stars": 4657,
       "url": "https://github.com/jangviktor-web/nihaixia"
     }
   ]
